@@ -29,7 +29,7 @@
       "state": "SMTP_ACCEPTED"
     },
     "d1a1df72cb3b82f51043f306": {
-      "attempts": 0,
+      "attempts": 1,
       "content_sha256": "9e6eb82716c7c338b084da3a1692e2c55631debc1fcdc9095b25a089d0c2da26",
       "day": "2026-11-29",
       "id": "d1a1df72cb3b82f51043f306",
@@ -38,9 +38,9 @@
         "doi:10.1145/3789240.3829179",
         "doi:10.1145/3789240.3829197"
       ],
-      "last_event": "PREPARED_OFFLINE",
+      "last_event": "HANDOFF_MAY_HAVE_STARTED",
       "smtp_ack": false,
-      "state": "PREPARED"
+      "state": "ATTEMPTING"
     },
     "e57fce1b485490525b43c4e3": {
       "attempts": 1,

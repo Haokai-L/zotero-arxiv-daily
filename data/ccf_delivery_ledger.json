@@ -66,9 +66,9 @@
         "doi:10.1109/infocom59046.2026.11571646",
         "doi:10.1145/3789240.3829154"
       ],
-      "last_event": "HANDOFF_MAY_HAVE_STARTED",
-      "smtp_ack": false,
-      "state": "ATTEMPTING"
+      "last_event": "SERVER_ACCEPTED_SUBMISSION",
+      "smtp_ack": true,
+      "state": "SMTP_ACCEPTED"
     },
     "caae607f3e9cc9f594f03e41": {
       "attempts": 1,

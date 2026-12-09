@@ -98,6 +98,20 @@
       "smtp_ack": true,
       "state": "SMTP_ACCEPTED"
     },
+    "bd405c03c0c1e0311a8335b0": {
+      "attempts": 0,
+      "content_sha256": "f2cced34796c6514f158685b2556be5fd1392fe347a25c6c1cab025327eae8cf",
+      "day": "2026-12-09",
+      "id": "bd405c03c0c1e0311a8335b0",
+      "keys": [
+        "doi:10.1145/3789240.3829138",
+        "doi:10.1145/3789240.3829165",
+        "doi:10.1145/3795866.3844458"
+      ],
+      "last_event": "PREPARED_OFFLINE",
+      "smtp_ack": false,
+      "state": "PREPARED"
+    },
     "c4a1a24459e7393d82a05feb": {
       "attempts": 1,
       "content_sha256": "963dc7c82ce04a345217f28638f1403385b5d83427fc1ffc35bb359b99383322",
